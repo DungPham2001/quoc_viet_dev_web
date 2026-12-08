@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QUOCVIETDEV | Trạm giải trí</title>
+  <meta name="description" content="QUOCVIETDEV — trang giải trí của Nguyễn Quốc Việt.">
+  <meta name="theme-color" content="#fff4dc">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="wrap header__inner">
+      <a href="#top" class="logo"><img src="favicon.svg" alt="" width="46" height="46"><span class="logo__text">QUOCVIET<small>DEV</small></span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Chính">
+        <a href="#topics">Chuyên mục</a>
+        <a href="#game">Mini game</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#faq">Hỏi đáp</a>
+        <a href="#contact" class="btn btn--tomato btn--sm">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div class="hero__text">
+        <p class="sticker">★ Trạm giải trí · Việt Nam</p>
+        <h1>Rảnh rồi?<br><span class="hl hl--yellow">Vào đây</span><br><span class="hl hl--blue">chơi thôi!</span></h1>
+        <p class="hero__sub">QUOCVIETDEV là góc giải trí của Nguyễn Quốc Việt. Chưa biết làm gì thì quay một vòng, để may mắn chọn giúp bạn.</p>
+        <div class="actions">
+          <a href="#game" class="btn btn--tomato">Chơi lật hình</a>
+          <a href="#topics" class="btn">Xem chuyên mục</a>
+        </div>
+      </div>
+
+      <div class="wheel-box">
+        <p class="wheel-box__title">Hôm nay chơi gì?</p>
+        <div class="wheel-area">
+          <span class="wheel-pointer" aria-hidden="true"></span>
+          <div class="wheel" id="wheel" aria-hidden="true">
+            <span style="--i:0">🎬</span><span style="--i:1">🎵</span><span style="--i:2">🎮</span><span style="--i:3">😂</span>
+            <span style="--i:4">🍿</span><span style="--i:5">🎤</span><span style="--i:6">🧩</span><span style="--i:7">📸</span>
+          </div>
+          <button class="wheel-spin" id="spin">QUAY</button>
+        </div>
+        <p class="wheel-result" id="result" aria-live="polite">Bấm “Quay” để nhận gợi ý.</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>PHIM ẢNH ✦ ÂM NHẠC ✦ GAME ✦ HÀI HƯỚC ✦ PHIM ẢNH ✦ ÂM NHẠC ✦ GAME ✦ HÀI HƯỚC ✦ PHIM ẢNH ✦ ÂM NHẠC ✦ GAME ✦ HÀI HƯỚC ✦&nbsp;</span>
+        <span>PHIM ẢNH ✦ ÂM NHẠC ✦ GAME ✦ HÀI HƯỚC ✦ PHIM ẢNH ✦ ÂM NHẠC ✦ GAME ✦ HÀI HƯỚC ✦ PHIM ẢNH ✦ ÂM NHẠC ✦ GAME ✦ HÀI HƯỚC ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <section class="wrap section" id="topics">
+      <h2>Chọn món <span class="hl hl--pink">giải trí</span></h2>
+      <div class="bento">
+        <article class="tile tile--blue tile--big">
+          <span class="tile__icon" aria-hidden="true">🎬</span>
+          <h3>Phim ảnh</h3>
+          <p>Những thước phim hay cho buổi tối thảnh thơi. Chuẩn bị bắp rang và chọn chỗ ngồi thật êm.</p>
+          <ul class="tags"><li>Phim hay</li><li>Trailer</li><li>Cảm nhận</li></ul>
+        </article>
+        <article class="tile tile--yellow tile--wide">
+          <span class="tile__icon" aria-hidden="true">🎵</span>
+          <h3>Âm nhạc</h3>
+          <p>Giai điệu giúp bạn nạp lại năng lượng.</p>
+          <ul class="tags"><li>Playlist</li><li>Thư giãn</li><li>Sôi động</li></ul>
+        </article>
+        <article class="tile tile--lime">
+          <span class="tile__icon" aria-hidden="true">🎮</span>
+          <h3>Game</h3>
+          <p>Rèn trí nhớ, phá kỷ lục của chính mình.</p>
+        </article>
+        <article class="tile tile--pink">
+          <span class="tile__icon" aria-hidden="true">😂</span>
+          <h3>Hài hước</h3>
+          <p>Chút tiếng cười cho ngày bớt căng.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="arcade" id="game">
+      <div class="wrap section arcade__grid">
+        <div>
+          <h2>Lật hình<br>ghép cặp</h2>
+          <p>Tìm đủ 8 cặp giống nhau với số lượt lật ít nhất.</p>
+          <dl class="score">
+            <div><dt>Lượt</dt><dd id="moves">0</dd></div>
+            <div><dt>Cặp</dt><dd><span id="pairs">0</span>/8</dd></div>
+            <div><dt>Kỷ lục</dt><dd id="best">–</dd></div>
+          </dl>
+          <p class="status" id="status" aria-live="polite">Chạm một ô để bắt đầu.</p>
+          <button class="btn btn--yellow" id="restart">Xáo bài lại</button>
+        </div>
+        <div class="board" id="board">
+          <noscript><p>Mini game cần bật JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section about" id="about">
+      <div class="idcard">
+        <div class="idcard__top">THẺ CHỦ TRẠM</div>
+        <div class="idcard__body">
+          <div class="idcard__avatar" aria-hidden="true">QV</div>
+          <dl>
+            <dt>Họ tên</dt><dd>NGUYỄN QUỐC VIỆT</dd>
+            <dt>Trang</dt><dd>QUOCVIETDEV</dd>
+            <dt>Nội dung</dt><dd>Giải trí</dd>
+          </dl>
+        </div>
+        <div class="idcard__code" aria-hidden="true"></div>
+      </div>
+      <div>
+        <h2>Chào bạn, <span class="hl hl--lime">mình là Việt.</span></h2>
+        <p class="lead">Mình làm trang này để bạn có một chỗ ghé qua khi cần nghỉ tay: chọn thứ muốn xem, chơi một ván nhỏ rồi quay lại công việc với tâm trạng tốt hơn.</p>
+        <ul class="points">
+          <li>Không cần đăng ký tài khoản</li>
+          <li>Chơi ngay trên trình duyệt</li>
+          <li>Dùng được trên điện thoại</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section faq" id="faq">
+      <h2>Hỏi nhanh,<br>đáp gọn</h2>
+      <div>
+        <details open><summary>QUOCVIETDEV là gì?</summary><p>Là trang giải trí của Nguyễn Quốc Việt.</p></details>
+        <details><summary>Chơi có mất phí hay cần đăng ký không?</summary><p>Vòng quay và game lật hình mở là dùng được ngay, không cần đăng ký.</p></details>
+        <details><summary>Kỷ lục được lưu ở đâu?</summary><p>Chỉ lưu trong trình duyệt trên thiết bị của bạn.</p></details>
+        <details><summary>Làm sao để góp ý nội dung?</summary><p>Bạn gửi email hoặc dùng form liên hệ bên dưới.</p></details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact">
+      <div class="postcard">
+        <div>
+          <h2>Gửi mình<br>một tấm thiệp</h2>
+          <dl class="info">
+            <dt>Người nhận</dt><dd>NGUYỄN QUỐC VIỆT</dd>
+            <dt>Email</dt><dd><a href="mailto:mpbpo26@gmail.com">mpbpo26@gmail.com</a> <button class="copy" data-copy="mpbpo26@gmail.com">Sao chép</button></dd>
+            <dt>Địa chỉ</dt><dd>Nam Giang, Tây Giang, Tây Sơn - 590000, Việt Nam (VN)</dd>
+          </dl>
+        </div>
+        <form id="contact-form">
+          <label>Tên của bạn<input name="name" required autocomplete="name"></label>
+          <label>Tiêu đề<input name="subject" required></label>
+          <label>Lời nhắn<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn btn--tomato" type="submit">Soạn email</button>
+          <p class="note">Nút này mở ứng dụng email trên máy bạn để gửi đi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__brand">QUOCVIETDEV</p>
+      <div class="footer__row">
+        <address>
+          NGUYỄN QUỐC VIỆT<br>
+          Nam Giang, Tây Giang, Tây Sơn - 590000, Việt Nam (VN)<br>
+          <a href="mailto:mpbpo26@gmail.com">mpbpo26@gmail.com</a>
+        </address>
+        <nav aria-label="Pháp lý">
+          <a href="privacy.html">Chính sách bảo mật</a>
+          <a href="terms.html">Điều khoản sử dụng</a>
+          <a href="#top">Lên đầu trang ↑</a>
+        </nav>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> QUOCVIETDEV</p>
+    </div>
+  </footer>
+</body>
+</html>
